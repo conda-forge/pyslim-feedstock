@@ -1,5 +1,5 @@
 {% set name = "pyslim" %}
-{% set version = "1.1.1" %}
+{% set version = "1.2.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 5cfc04427cdd3df94fb149ba511e674c2212c581f6f31e9422171fa98ba9a399
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 6e21f7b71f95704055ca16d0f9b8585e7a3772e2b000d48ed4894a6f46488926
 
 build:
   number: 0
@@ -24,7 +24,7 @@ requirements:
     - python >={{ python_min }}
     - attrs
     - kastore
-    - msprime 
+    - msprime
     - numpy
     - tskit
 
