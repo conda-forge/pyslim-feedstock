@@ -1,6 +1,5 @@
 {% set name = "pyslim" %}
 {% set version = "1.2.0" %}
-{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -17,11 +16,11 @@ build:
 
 requirements:
   host:
-    - python {{ python_min }}
+    - python
     - setuptools
     - pip
   run:
-    - python >={{ python_min }}
+    - python
     - attrs
     - kastore
     - msprime
@@ -30,7 +29,7 @@ requirements:
 
 test:
   requires:
-    - python {{ python_min }}
+    - python
   imports:
     - pyslim
 
